@@ -2,7 +2,7 @@
 <h3 align="center">Web Template</h3>
 <p align="center">Clean Web template using NextJS 15, React 19, AuthJS, ShadCN UI and Postgres</p>
 <p align="center">
-    <a href="https://github.com/nkitan/api-server-template/blob/master/LICENSE.md"><img src="https://img.shields.io/badge/license-AGPL-blue.svg" alt="GNU-AGPL License"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
     <a href="https://github.com/nkitan/api-server-template/issues"><img src="https://img.shields.io/badge/contributions-welcome-ff69b4.svg" alt="Contributions Are Welcome"></a>
 </p>
 
@@ -34,4 +34,4 @@ The webpage can then be accessed at http://localhost:3000
 
 ## License
 
-This project is licensed under the GNU AGPLv3 License - see the [LICENSE.md](LICENSE.md) file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
