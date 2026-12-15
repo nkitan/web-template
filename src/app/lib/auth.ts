@@ -21,7 +21,9 @@ declare module "next-auth" {
   interface User {
     role: string;
     refresh_token: string;
-    refresh_token_expiry: number;
+    // Prisma maps the refresh_token_expiry column to BigInt; the jwt
+    // callback below serializes it with toString().
+    refresh_token_expiry: bigint;
   }
 }
 
