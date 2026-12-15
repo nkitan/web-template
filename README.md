@@ -15,7 +15,7 @@
 - Latest Version of NextJS, ReactJS and AuthJS
 - Built using ShadCN UI 
 
-A list of upcoming / in-progress features can be found in the [TODO.md](TODO.md) file
+A list of upcoming / in-progress features can be found in the [docs/TODO.md](docs/TODO.md) file
 
 ## Usage
 
